@@ -1,0 +1,10 @@
+# Exemplu pentru /etc/cloudflared/config.yml
+# Dacă tunelul există deja (alte subdomenii), adaugă doar regula pentru pen.razvanradulescu.ro
+# în lista "ingress", ÎNAINTEA regulii finale http_status:404.
+tunnel: <TUNNEL_ID>
+credentials-file: /etc/cloudflared/<TUNNEL_ID>.json
+
+ingress:
+  - hostname: pen.razvanradulescu.ro
+    service: http://127.0.0.1:8088
+  - service: http_status:404

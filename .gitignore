@@ -1,0 +1,11 @@
+# Materialele sursă (PDF-uri protejate de drepturi de autor) NU intră în repo
+*.pdf
+*:Zone.Identifier
+materiale/
+*.txt
+!deploy/*.txt
+
+# diverse
+.DS_Store
+node_modules/
+*.png
